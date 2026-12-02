@@ -16,16 +16,16 @@ Inspired by some of my favorite games, Outer Wilds and Super Mario Galaxy, I wan
 ---
 ## Planetary Gravity System
 
-| **Walking on Planet Gravity**<br>I created a system where the player can walk, run, and jump all the way around a small planet. The camera constantly adjusts to the player's new "up" direction.| ![Describe the image](section-right.jpg) |
+| **Walking on Planet Gravity**<br>I created a system where the player can walk, run, and jump all the way around a small planet. The camera constantly adjusts to the player's new "up" direction.| ![Walk on planet GIF](WalkOnPlanet.gif) |
 | --- | --- |
 
-| ![Describe the image](section-left.jpg) | **Flying in Zero-G**<br>The player can fly from planet to planet, affected by gravity only if they are within the planet's gravity radius. |
+| ![Fly To Planet GIF](FlyToPlanet.gif) | **Flying in Zero-G**<br>The player can fly from planet to planet, affected by gravity only if they are within the planet's gravity radius. |
 | --- | --- |
 
-| **Speed Boosts**<br>Flying is made more enjoyable by controls to rapidly speed up and slow down. FOV changes during acceleration and deceleration create a sense of momentum. | ![Describe the image](section-right.jpg) |
+| **Speed Boosts**<br>Flying is made more enjoyable by controls to rapidly speed up and slow down. FOV changes during acceleration and deceleration create a sense of momentum. | ![FOV Change GIF](FOVChange.gif) |
 | --- | --- | 
 
-| ![Describe the image](section-left.jpg) | **Omnidirectional Flying**<br>Flying is omnidirectional, and the player can rotate their camera to any angle in order to orient themselves in space. |
+| ![Rotate Camera GIF](RotateCamera.gif) | **Omnidirectional Flying**<br>Flying is omnidirectional, and the player can rotate their camera to any angle in order to orient themselves in space. |
 | --- | --- |
 
 
